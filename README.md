@@ -1,6 +1,8 @@
 # 📊 Implementasi Business Intelligence pada Dataset Brazilian E-Commerce Menggunakan Data Warehouse dan Tableau
 
 ```
+KELOMPOK 16 - SISTEM INFORMASI C 2024
+
 Zyrus Alfredo Randan Malinggato (2409116120)
 Indah Maramin Al Inayah (2409116086)
 Tsabitah Kawiswara (2409116099)
